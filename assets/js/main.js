@@ -2073,6 +2073,15 @@ function initInquiryModal() {
   const form = document.getElementById('nkInquiryForm');
   if (!modal) return;
 
+  // Let couples inquire before venue or wedding date is finalized.
+  ['inqDate', 'inqCity'].forEach(id => {
+    const input = form?.querySelector('#' + id);
+    if (!input) return;
+    input.required = false;
+    const marker = form.querySelector('label[for="' + id + '"] .req');
+    if (marker) marker.textContent = ' (optional)';
+  });
+
   function openModal() {
     modal.hidden = false;
     document.body.style.overflow = 'hidden';
@@ -2090,6 +2099,7 @@ function initInquiryModal() {
     if (trigger) {
       e.preventDefault();
       openModal();
+      if (typeof window.gtag === 'function') window.gtag('event', 'inquiry_open');
     }
     if (e.target.closest('[data-inquiry-close]')) {
       closeModal();
@@ -2127,18 +2137,19 @@ function initInquiryModal() {
   form?.addEventListener('submit', e => {
     e.preventDefault();
     const { name, phone, date, city, notes, services } = getInquiryData();
-    if (!name || !phone || !date || !city) {
-      alert('Please fill in your Name, Phone, Date, and City/Venue.');
+    if (!name || !phone) {
+      alert('Please enter your name and phone / WhatsApp number. Wedding date and venue are optional.');
       return;
     }
 
     const sList = services.length ? services.join(', ') : 'Royal Wedding Coverage';
-    const text = `Hi Sonu & Wedding Shedding team! 👋\n\nI would like to check availability and get an instant quote:\n• Name: ${name}\n• Phone: ${phone}\n• Event Date: ${date}\n• City / Venue: ${city}\n• Services: ${sList}${notes ? `\n• Notes: ${notes}` : ''}\n\nLooking forward to hearing from you!`;
+    const text = `Hi Sonu & Wedding Shedding team! 👋\n\nI would like to check availability and get an instant quote:\n• Name: ${name}\n• Phone: ${phone}\n• Event Date: ${date || 'Not finalized'}\n• City / Venue: ${city || 'Not finalized'}\n• Services: ${sList}${notes ? `\n• Notes: ${notes}` : ''}\n\nLooking forward to hearing from you!`;
 
     const waUrl = `https://wa.me/917503550936?text=${encodeURIComponent(text)}`;
     trackInquiryHandoff('whatsapp');
-    window.open(waUrl, '_blank', 'noopener,noreferrer');
     closeModal();
+    // Direct navigation avoids popup-blocker failures. This opens a draft, not a sent lead.
+    window.location.assign(waUrl);
   });
 
   // Submit via Email
@@ -2152,7 +2163,7 @@ function initInquiryModal() {
 
     const sList = services.length ? services.join(', ') : 'Wedding Photography';
     const subject = `Wedding Photography Inquiry - ${name} (${date || 'Upcoming'})`;
-    const body = `Hi Sonu,\n\nI would like to check availability for Wedding Shedding:\n\n• Name: ${name}\n• Phone: ${phone}\n• Event Date: ${date}\n• City / Venue: ${city}\n• Services: ${sList}\n• Notes: ${notes}\n\nBest regards,\n${name}`;
+    const body = `Hi Sonu,\n\nI would like to check availability for Wedding Shedding:\n\n• Name: ${name}\n• Phone: ${phone}\n• Event Date: ${date || 'Not finalized'}\n• City / Venue: ${city || 'Not finalized'}\n• Services: ${sList}\n• Notes: ${notes}\n\nBest regards,\n${name}`;
 
     const mailUrl = `mailto:weddingshedding.india@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     trackInquiryHandoff('email');
@@ -2204,7 +2215,9 @@ function initMetaPixelTracking() {
           contact_method: 'phone'
         });
       }
-    } else if (link.classList.contains('mob-book') || link.classList.contains('btn-inquire')) {
+    } else if (href.startsWith('mailto:')) {
+      if (typeof window.gtag === 'function') window.gtag('event', 'contact_click', { contact_method: 'email' });
+    } else if (!link.classList.contains('js-open-inquiry') && (link.classList.contains('mob-book') || link.classList.contains('btn-inquire'))) {
       if (window.fbq) {
         window.fbq('track', 'InitiateCheckout', {
           content_name: 'Book Inquiry Button Click'
