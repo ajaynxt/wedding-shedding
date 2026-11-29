@@ -80,7 +80,7 @@
   <!-- Luxury Weddings & Cinema -->
   <url>
     <loc>https://weddingshedding.in/weddings.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -108,7 +108,7 @@
   <!-- Corporate & Commercial Productions -->
   <url>
     <loc>https://weddingshedding.in/corporate.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -269,6 +269,14 @@
   </url>
   <url>
     <loc>https://weddingshedding.in/editing.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://weddingshedding.in/birthday-photographer-delhi.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://weddingshedding.in/ngo-documentary-film-delhi.html</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
 </urlset>
