@@ -631,7 +631,6 @@ function initProjectsGallery() {
     "royal-wedding": {
       "title": "ROYAL WEDDING CELEBRATION",
       "images": [
-        "assets/images/ws_hero.jpg?v=3",
         "assets/images/ws_haldi_couple.jpg?v=4",
         "assets/images/ws_photo-01.jpg?v=3",
         "assets/images/ws_celebration_01.jpg?v=3",
