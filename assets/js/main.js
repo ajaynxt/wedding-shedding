@@ -660,7 +660,6 @@ function initProjectsGallery() {
       "title": "ROMANTIC PRE-WEDDING & DESTINATION STORIES",
       "images": [
         "assets/images/ws_photo-05.jpg?v=3",
-        "assets/images/ws_couple_portrait.jpg?v=3",
         "assets/images/ws_photo-01.jpg?v=3",
         "assets/images/ws_photo-02.jpg?v=3",
         "assets/images/ws_photo-04.jpg?v=3"
