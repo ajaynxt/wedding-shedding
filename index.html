@@ -87,6 +87,26 @@
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="assets/css/style.css?v=16">
+  <style id="ws-mobile-hero-fix">
+    @media(max-width:767px){
+      #nkh .nkh__stage{touch-action:pan-y pinch-zoom;height:clamp(320px,calc(100svh - 220px),560px);}
+      #nkh .nkh__header{min-width:0;min-height:0;}
+      #nkh .nkh__header .nkh__subtitle{white-space:normal!important;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere;}
+      #nkh .nkh__body{left:0;transform:none;box-sizing:border-box;width:100%;padding:clamp(12px,4vw,22px);}
+      #nkh .nkh__name{font-size:clamp(24px,7vw,32px);overflow-wrap:anywhere;}
+      #nkh .nkh__desc{font-size:13px;line-height:1.45;margin-bottom:12px;}
+      #nkh .nkh__go{white-space:normal;letter-spacing:1px;line-height:1.4;}
+      #nkh .nkh__ctrl{box-sizing:border-box;min-width:0;margin-top:0;grid-template-columns:auto minmax(0,1fr) auto;gap:6px;}
+      #nkh .nkh__count{font-size:12px;letter-spacing:0;}
+      #nkh .nkh__count b{font-size:20px;margin-right:2px;}
+      #nkh .nkh__btns{gap:4px;}
+      #nkh .nkh__pause{min-width:58px;padding:6px 8px;font-size:13px;}
+    }
+    @media(max-width:767px) and (prefers-reduced-motion:no-preference){
+      #nkh.nkh-ready .nkh__item:nth-child(5) .nkh__img{animation:wsHeroMobileReveal .32s ease-out;}
+      @keyframes wsHeroMobileReveal{from{opacity:.7}to{opacity:1}}
+    }
+  </style>
 
   <link rel="preload" as="image" href="assets/images/ws_hero_haldi_kiss_sunglasses.webp" fetchpriority="high">
 
@@ -2915,7 +2935,7 @@ document.querySelectorAll('#event-enquiry input,#event-enquiry select').forEach(
   </div>
 
   <!-- Scripts -->
-  <script src="assets/js/main.js?v=18"></script>
+  <script src="assets/js/main.js?v=19"></script>
 <script id="nx-client-motion-script">
 (()=>{"use strict";if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;const targets=[...document.querySelectorAll(".nkx-feat__main,.nkx-feat__inset img,.nk-services-section .camera-reel-imgwrap img,.nk-projects-section .camera-reel-imgwrap img,.nk-films-section h2,.nk-packages-section h2,.nk-cta-section h2")];const observer=new IntersectionObserver(entries=>{let i=0;for(const e of entries){if(!e.isIntersecting)continue;observer.unobserve(e.target);e.target.style.setProperty("--nx-client-delay",Math.min(i++*65,195)+"ms");e.target.classList.add("nx-client-enter");e.target.addEventListener("animationend",()=>{e.target.classList.remove("nx-client-enter");e.target.style.removeProperty("--nx-client-delay")},{once:true})}},{threshold:.12});targets.forEach(el=>{if(el.getBoundingClientRect().top>innerHeight*.85)observer.observe(el)});})();
 </script>
