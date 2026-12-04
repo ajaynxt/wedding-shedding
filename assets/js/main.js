@@ -329,7 +329,7 @@ function initHeroCarousel() {
   let focus = false;
   let visible = true;
   let holdUntil = 0;
-  let pausedByUser = true;
+  let pausedByUser = reduce || !matchMedia('(max-width: 767px)').matches;
 
   root.style.setProperty('--dur', DUR + 'ms');
   const ACTIVE = 4; // Zero-based: 5th slot is the open card
@@ -401,6 +401,13 @@ function initHeroCarousel() {
       li.inert = !shown;
       if (li.firstElementChild) li.firstElementChild.tabIndex = shown ? 0 : -1;
     });
+    // Prime adjacent mobile slides before they become visible.
+    if (matchMedia('(max-width: 767px)').matches) {
+      [ACTIVE - 1, ACTIVE, ACTIVE + 1].forEach(k => {
+        const im = items()[k]?.querySelector('img');
+        if (im) im.loading = 'eager';
+      });
+    }
     restartBar();
   }
 
@@ -442,6 +449,10 @@ function initHeroCarousel() {
     clearTimeout(timer);
     if (reduce) return;
     root.classList.toggle('is-paused', !running());
+    if (!pausedByUser && !hover && !focus && visible && !document.hidden && Date.now() < holdUntil) {
+      timer = setTimeout(schedule, Math.max(0, holdUntil - Date.now()) + 20);
+      return;
+    }
     if (running()) {
       root.classList.add('is-playing');
       timer = setTimeout(function() {
@@ -458,12 +469,11 @@ function initHeroCarousel() {
     go(steps);
     root.classList.remove('is-playing');
     clearTimeout(timer);
-    setTimeout(schedule, DUR + 20);
+    schedule();
   }
 
   const pauseBtn = root.querySelector('.nkh__pause');
   if (pauseBtn) {
-    pausedByUser = true;
     const updatePause = () => {
       pauseBtn.textContent = pausedByUser ? 'Play' : 'Pause';
       pauseBtn.setAttribute('aria-pressed', String(pausedByUser));
@@ -535,6 +545,7 @@ function initHeroCarousel() {
   stage.addEventListener('touchstart', function(e) {
     const t = e.touches[0]; sx = t.clientX; sy = t.clientY; t0 = Date.now(); swiped = false;
   }, { passive: true });
+  stage.addEventListener('touchcancel', function() { swiped = false; t0 = 0; }, { passive: true });
   stage.addEventListener('touchend', function(e) {
     const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
     if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.2 && Date.now() - t0 < 800) {
