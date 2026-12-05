@@ -9743,3 +9743,29 @@ html {scroll-padding-top:80px;}
   .nkf__tag { margin-bottom: 10px !important; }
   .nkf__menus { gap: 12px; padding-top: 12px; margin-top: 12px; }
 }
+
+
+/* CAMERA FOOTER — WIDER BODY, SHORTER PROFILE */
+.nkf__scene {
+  width: 100%;
+  max-width: 1120px;
+}
+.nkf__cam {
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+.nkf__screenwrap {
+  max-width: 420px;
+}
+.nkf__glass {
+  aspect-ratio: 16 / 9;
+}
+@media (max-width: 1100px) {
+  .nkf__scene { max-width: 900px; }
+  .nkf__screenwrap { max-width: 100%; }
+}
+@media (max-width: 767px) {
+  .nkf__scene { max-width: 100%; }
+  .nkf__cam { padding-top: 18px; padding-bottom: 10px; }
+  .nkf__glass { aspect-ratio: 16 / 9; }
+}
