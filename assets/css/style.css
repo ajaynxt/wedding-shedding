@@ -9706,3 +9706,83 @@ html {scroll-padding-top:80px;}
   .nkx-stats__track {animation:none!important;}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important;}}
+
+
+/* ============================================================
+   COMPACT CAMERA FOOTER — balanced proportions
+   Keep the vintage camera identity without letting it dominate
+   the page, especially on smaller screens.
+   ============================================================ */
+.nkf {
+  padding: clamp(64px, 6vw, 84px) clamp(12px, 2vw, 20px) 18px;
+}
+.nkf__scene {
+  max-width: 760px;
+}
+.nkf__cam {
+  padding: clamp(14px, 1.5vw, 18px) clamp(12px, 1.4vw, 18px) clamp(12px, 1.2vw, 16px);
+  border-radius: 17px;
+}
+.nkf__main {
+  column-gap: clamp(12px, 1.7vw, 22px);
+}
+.nkf__screenwrap {
+  max-width: 310px;
+}
+.nkf__hump {
+  width: clamp(150px, 15vw, 185px);
+}
+.nkf__pad {
+  width: 68px;
+  height: 68px;
+}
+.nkf__pad::before {
+  inset: -4px;
+  -webkit-mask: radial-gradient(circle, transparent 35px, #000 36px);
+  mask: radial-gradient(circle, transparent 35px, #000 36px);
+}
+.nkf button.nkf__arr {
+  width: 18px;
+  height: 18px;
+}
+.nkf button.nkf__arr--u { left: 25px; top: 1px; }
+.nkf button.nkf__arr--d { left: 25px; bottom: 1px; }
+.nkf button.nkf__arr--l { left: 1px; top: 25px; }
+.nkf button.nkf__arr--r { right: 1px; top: 25px; }
+.nkf button.nkf__b.nkf__ok {
+  width: 28px;
+  height: 28px;
+  margin: -14px 0 0 -14px;
+}
+.nkf__sm { width: 26px; height: 26px; }
+.nkf a.nkf__ic, .nkf a.nkf__ic:visited {
+  width: 34px;
+  height: 34px;
+}
+@media (max-width: 1100px) {
+  .nkf__scene { max-width: 720px; }
+}
+@media (max-width: 767px) {
+  .nkf { padding: 56px 8px 16px; }
+  .nkf__scene { width: min(100%, 360px); }
+  .nkf__cam { padding: 20px 10px 12px; border-radius: 16px; }
+  .nkf__hump { width: 130px; }
+  .nkf__screenwrap { width: 100%; max-width: 100%; }
+  .nkf__main { row-gap: 14px; }
+  .nkf__pad { width: 64px; height: 64px; }
+  .nkf__pad::before {
+    inset: -4px;
+    -webkit-mask: radial-gradient(circle, transparent 33px, #000 34px);
+    mask: radial-gradient(circle, transparent 33px, #000 34px);
+  }
+  .nkf button.nkf__arr { width: 18px; height: 18px; }
+  .nkf button.nkf__arr--u { left: 23px; top: 1px; }
+  .nkf button.nkf__arr--d { left: 23px; bottom: 1px; }
+  .nkf button.nkf__arr--l { left: 1px; top: 23px; }
+  .nkf button.nkf__arr--r { right: 1px; top: 23px; }
+  .nkf button.nkf__b.nkf__ok { width: 26px; height: 26px; margin: -13px 0 0 -13px; }
+  .nkf__ctrl { gap: 12px; }
+  .nkf__name { font-size: 22px !important; }
+  .nkf__pad { flex: 0 0 64px; }
+  .nkf a.nkf__ic, .nkf a.nkf__ic:visited { width: 32px; height: 32px; }
+}
