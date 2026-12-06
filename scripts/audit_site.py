@@ -59,12 +59,41 @@ def local_path(url, base):
     if p.is_dir(): p /= "index.html"
     return p
 
+def validate_schema(node, page_name):
+    """Check structured-data fields that can be validated without inventing facts."""
+    if isinstance(node, dict):
+        schema_type = node.get("@type")
+        is_video = schema_type == "VideoObject" or (
+            isinstance(schema_type, list) and "VideoObject" in schema_type
+        )
+        if is_video:
+            for field in ("name", "thumbnailUrl", "uploadDate"):
+                if not node.get(field):
+                    errors.append(f"{page_name}: VideoObject missing required {field}")
+            content_url = node.get("contentUrl")
+            if (
+                isinstance(content_url, str)
+                and "drive.google.com/file/d/" in content_url
+                and content_url.rstrip("/").endswith("/preview")
+            ):
+                errors.append(
+                    f"{page_name}: VideoObject contentUrl points to a Drive preview page; "
+                    "use a direct video file URL or omit contentUrl and keep embedUrl"
+                )
+        for value in node.values():
+            validate_schema(value, page_name)
+    elif isinstance(node, list):
+        for value in node:
+            validate_schema(value, page_name)
+
 for path in sorted(ROOT.glob("*.html")):
     p = Page()
     p.feed(path.read_text(encoding="utf-8"))
     for raw in p.jsonld:
-        try: json.loads(raw)
-        except ValueError as exc: errors.append(f"{path.name}: invalid JSON-LD: {exc}")
+        try:
+            validate_schema(json.loads(raw), path.name)
+        except ValueError as exc:
+            errors.append(f"{path.name}: invalid JSON-LD: {exc}")
     for ref in set(p.refs):
         try: target = local_path(ref, path)
         except ValueError: warnings.append(f"{path.name}: malformed URL {ref}"); continue
