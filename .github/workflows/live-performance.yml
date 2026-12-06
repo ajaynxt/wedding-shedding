@@ -4,6 +4,14 @@ on:
   push:
     branches: [main]
     paths:
+      - '*.html'
+      - '**/*.html'
+      - 'assets/css/**'
+      - 'assets/js/**'
+      - 'assets/images/**'
+      - 'robots.txt'
+      - 'sitemap.xml'
+      - 'scripts/**'
       - '.github/workflows/live-performance.yml'
 permissions:
   contents: read
