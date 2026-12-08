@@ -329,7 +329,7 @@ function initHeroCarousel() {
   let focus = false;
   let visible = true;
   let holdUntil = 0;
-  let pausedByUser = reduce || !matchMedia('(max-width: 767px)').matches;
+  let pausedByUser = reduce; // Autoplay on desktop and mobile; respect reduced-motion preference.
 
   root.style.setProperty('--dur', DUR + 'ms');
   const ACTIVE = 4; // Zero-based: 5th slot is the open card
