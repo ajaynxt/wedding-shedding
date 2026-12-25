@@ -37,3 +37,5 @@ body:not(.theme-dark)>header:not(.site-header){background:#fdfaf3}
 .ws-price-area .ws-price-btn{background:#17402f;border:1px solid #17402f}
 .ws-price-area .ws-price-btn:hover{background:#0e2b1f}
 .ws-price-days button[aria-pressed=true]{background:#17402f!important;border-color:#17402f!important}
+body:not(.theme-dark) main #nkh{background:radial-gradient(70% 70% at 50% 45%,#fffdf7,#f7efdf)!important}
+body:not(.theme-dark) main #nkh .nkh__header{background:#fffcf5!important;border-color:#dcc897!important}
