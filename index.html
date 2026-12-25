@@ -427,7 +427,7 @@
 <link rel="stylesheet" href="/assets/css/luxury.css?v=3">
 <link rel="stylesheet" href="/assets/css/framing.css?v=5">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/cormorant-garamond-latin-wght-normal.woff2">
-<link rel="stylesheet" href="/assets/css/glass.css?v=5">
+<link rel="stylesheet" href="/assets/css/glass.css?v=6">
 <link rel="stylesheet" href="/assets/css/camera.css?v=3">
 <script defer src="/assets/js/camera.js?v=2"></script>
 <link rel="stylesheet" href="/assets/css/home.css?v=3">
@@ -825,12 +825,24 @@
 @keyframes xmFade{from{opacity:0;translate:0 6px}to{opacity:1;translate:0 0}}
 }
 </style>
-<aside id="xmas" aria-label="Christmas greeting" hidden>
+<aside id="xmas" aria-label="Festive greeting" data-wish="Warm wishes from Wedding Shedding" hidden>
 <svg class="xmas__wire" aria-hidden="true" preserveAspectRatio="none"></svg>
-<p class="xmas__msg"><strong>Happy Christmas</strong><span>Warm wishes from Wedding Shedding</span></p>
-<button type="button" aria-label="Close Christmas greeting">&times;</button>
+<p class="xmas__msg"><strong></strong><span></span></p>
+<button type="button" aria-label="Close greeting">&times;</button>
 </aside>
-<script>(()=>{const d=new Date(Date.now()+198e5);let c;try{c=sessionStorage.getItem("xmas-closed")}catch(_){}if(c||d.getUTCMonth()!==11||d.getUTCDate()<18)return;document.getElementById("xmas").hidden=false;const s=document.createElement("script");s.src="/assets/js/xmas.js?v=2";s.defer=true;document.head.append(s)})()</script>
+<script>/* Festive calendar, IST. Preview any day with ?festive=2027-01-10 */
+(()=>{const q=/[?&]festive=(\d{4})-(\d\d)-(\d\d)/.exec(location.search),n=new Date(Date.now()+198e5),y=q?+q[1]:n.getUTCFullYear(),m=q?+q[2]:n.getUTCMonth()+1,d=q?+q[3]:n.getUTCDate(),k=m*100+d,box=document.getElementById("xmas"),wish=box.dataset.wish,
+ms=y%4===3||y%4===0?115:114, /* Makar Sankranti: 15 Jan in 2027, 2028, 2031; 14 Jan in 2029, 2030 */
+soon=c=>"Coming soon · "+c+(c===1?" day":" days")+" to go";let f;
+const xEnd=y===2026?1224:1225; /* 2026: New Year took over on the 25th */
+if(k>=1218&&k<=xEnd)f=["christmas","Happy Christmas",wish];
+else if(k>xEnd)f=["newyear-soon","New Year "+(y+1),soon(1232-k)];
+else if(k<=105)f=["newyear","Happy New Year "+y,wish];
+else if(k<ms)f=["sankranti-soon","Makar Sankranti",soon(ms-k)];
+else if(k===ms)f=["sankranti","Happy Makar Sankranti",wish];
+let c;try{c=sessionStorage.getItem("festive-closed")}catch(_){}if(!f||c===f[0])return;
+box.dataset.fest=f[0];box.querySelector("strong").textContent=f[1];box.querySelector("span").textContent=f[2];box.hidden=false;
+const s=document.createElement("script");s.src="/assets/js/festive.js?v=1";s.defer=true;document.head.append(s)})()</script>
 
   <section class="nkh" id="nkh" aria-label="Wedding Shedding Photography &amp; Film Services">
     <header class="nkh__header">
