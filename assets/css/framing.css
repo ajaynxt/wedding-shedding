@@ -1,0 +1,22 @@
+/* Photo framing: faces sit in the upper third, clear of captions. */
+.camera-reel-imgwrap{aspect-ratio:5/4!important}
+.camera-reel-imgwrap img{object-position:50% 12%}
+.project-card:not(.camera-reel-card) .project-card-img{aspect-ratio:5/4!important;max-height:none!important}
+#films .film-slide .nk-film-thumbwrap,.film-slide .nk-film-thumbwrap{max-height:none!important;aspect-ratio:16/9}
+.nk-film-thumbwrap img{object-position:50% 20%}
+:is(.camera-reel-imgwrap,.project-card-img) img:is([src*="haldi_groom_laugh"],[src*="haldi_ritual_bride"],[src*="mehendi_sunglasses"],[src*="purple_saree"],[src*="photo-04"]){object-position:50% 0!important}
+:is(.camera-reel-imgwrap,.project-card-img) img[src*="engagement_couple"]{object-position:50% 34%!important}
+:is(.camera-reel-imgwrap,.project-card-img) img[src*="red_bride_emerald"]{object-position:50% 18%!important}
+:is(.camera-reel-imgwrap,.project-card-img) img[src*="vintage_car_couple"]{object-position:22% 50%!important}
+.about-portrait-frame img{object-position:60% 40%}
+@media(min-width:768px){
+#nkh .nkh__name{font-size:clamp(30px,min(2.7vw,5vh),48px);margin-bottom:10px}
+#nkh .nkh__kicker{margin-bottom:8px}
+#nkh .nkh__desc{line-height:1.5;margin-bottom:12px}
+}
+@media(min-width:768px) and (max-height:900px){#nkh .nkh__desc{display:none}}
+/* Quicker carousel */
+#nkh .nkh__item{transition:flex-basis .45s var(--ease),margin .45s var(--ease),opacity .28s ease}
+#nkh img.nkh__img{transition:transform .6s var(--ease),filter .35s ease}
+#nkh .nkh__item:nth-child(5) .nkh__kicker{transition-delay:.08s}#nkh .nkh__item:nth-child(5) .nkh__name{transition-delay:.12s}
+#nkh .nkh__item:nth-child(5) .nkh__desc{transition-delay:.16s}#nkh .nkh__item:nth-child(5) .nkh__go{transition-delay:.2s}

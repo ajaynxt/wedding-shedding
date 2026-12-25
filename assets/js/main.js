@@ -322,7 +322,7 @@ function initHeroCarousel() {
   if (!list || !stage) return;
 
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const DUR = 5000;
+  const DUR = 3200;
   let timer = null;
   let busy = false;
   let hover = false;
@@ -515,7 +515,7 @@ function initHeroCarousel() {
   // Desktop hover card expand (5s arm delay)
   if (matchMedia('(hover:hover) and (pointer:fine)').matches) {
     const desk = function() { return window.innerWidth > 1024; };
-    const armAt = Date.now() + 5000;
+    const armAt = Date.now() + 3200;
     let lx = null, ly = null;
     list.addEventListener('mousemove', function(e) {
       if (!desk() || Date.now() < armAt) return;
@@ -1160,7 +1160,7 @@ function initPortfolioSlider() {
   const autoPulse = document.getElementById('portfolioAutoPulse');
   const autoLabel = document.getElementById('portfolioAutoLabel');
 
-  const INTERVAL = 3800; // 3.8s per slide
+  const INTERVAL = 2600; // 2.6s per slide
   let isPaused = false;
   let isHovered = false;
   let isTouching = false;
@@ -1609,7 +1609,7 @@ function initCameraFooter() {
 
   let i = 0;
   const n = slides.length;
-  const DUR = 5000;
+  const DUR = 3200;
   let t = null;
   let playing = false;
   let visible = false;
@@ -1755,7 +1755,7 @@ function initFilmsSlider() {
   let inView = !('IntersectionObserver' in window);
   let interacting = false;
   let timer = null;
-  const INTERVAL = 4500; // 4.5 seconds per slide
+  const INTERVAL = 3000; // 3 seconds per slide
 
   function updateHUD() {
     if (activeSlides.length === 0) return;
@@ -1910,7 +1910,7 @@ function setupAutoSlider(config) {
   let inView = !('IntersectionObserver' in window);
   let interacting = false;
   let timer = null;
-  const interval = config.interval || 4500;
+  const interval = config.interval || (config.progressFillId === 'reviewsProgressFill' ? 4500 : 3000);
 
   function updateHUD() {
     const pad = n => String(n).padStart(2, '0');
@@ -2031,7 +2031,7 @@ function initServicesSlider() {
     prevBtnId: 'servicesPrevBtn',
     nextBtnId: 'servicesNextBtn',
     playPauseBtnId: 'servicesPlayPauseBtn',
-    interval: 4500
+    interval: 3000
   });
 }
 

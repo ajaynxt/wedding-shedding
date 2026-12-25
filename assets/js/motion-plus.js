@@ -10,7 +10,7 @@ const kinds={
  photo:[{clipPath:"inset(14% 10%)",scale:"1.08"},{clipPath:"inset(0)",scale:"1"}],
  card:[{opacity:0,translate:"0 26px"},{opacity:1,translate:"0 0"}],
  track:[{opacity:.2,translate:"56px 0"},{opacity:1,translate:"0 0"}]};
-const time={title:820,photo:1000,card:640,track:900};
+const time={title:440,photo:520,card:340,track:460};
 const rules=[
 ["track","main .portfolio-slider-track,main .films-slider-track,main .regional-slider-track,main .services-slider-track,main .nk-reviews-slider-track,main .camera-reel-track"],
 ["title","main h2"],
@@ -26,7 +26,7 @@ const io=new IntersectionObserver(list=>{let i=0;
  for(const e of list){if(!e.isIntersecting)continue;io.unobserve(e.target);
   if(e.boundingClientRect.top<innerHeight*.35)continue;
   const kind=jobs.get(e.target);
-  e.target.animate(kinds[kind],{duration:time[kind]*(small?.75:1),delay:kind==="card"?Math.min(i++,4)*70:0,easing:EASE,fill:"backwards"});
+  e.target.animate(kinds[kind],{duration:time[kind]*(small?.75:1),delay:kind==="card"?Math.min(i++,4)*35:0,easing:EASE,fill:"backwards"});
  }},{rootMargin:"0px 0px -2% 0px"});
 for(const el of jobs.keys())if(el.getBoundingClientRect().top>innerHeight)io.observe(el);
 })();

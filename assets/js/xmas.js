@@ -15,7 +15,7 @@ function lights(){
   for(let i=0;i<swags;i++)for(let j=0;j<per;j++){
     const t=(j+.5)/per,x=(i+t)*span,y=4*sag*t*(1-t);
     const g=make("g",{class:"xmas__bulb",transform:`translate(${x.toFixed(1)} ${y.toFixed(1)})`});
-    const b=make("g",{});b.style.setProperty("--on",(first?250+n/total*1100:0)+"ms");b.style.setProperty("--tw",(3+(n*7%5)*.6)+"s");
+    const b=make("g",{});b.style.setProperty("--on",(first?120+n/total*550:0)+"ms");b.style.setProperty("--tw",(3+(n*7%5)*.6)+"s");
     b.append(make("circle",{r:17,cy:8,class:"xmas__glow"}),make("rect",{x:-1.6,y:-1,width:3.2,height:4,rx:.8,class:"xmas__cap"}),make("path",{d:"M0 3C3.6 5 3.8 10 0 14C-3.8 10-3.6 5 0 3Z",class:"xmas__glass c"+n%3}));
     g.append(b);wire.append(g);n++;
   }
