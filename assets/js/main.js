@@ -642,7 +642,6 @@ function initProjectsGallery() {
     "royal-wedding": {
       "title": "ROYAL WEDDING CELEBRATION",
       "images": [
-        "assets/images/ws_hero.jpg?v=4",
         "assets/images/ws_hero_poolside_couple.jpg?v=4",
         "assets/images/ws_hero_intimate_couple_embrace.jpg?v=4",
         "assets/images/ws_hero_tender_hand_kiss.jpg?v=4",
@@ -676,7 +675,7 @@ function initProjectsGallery() {
         "assets/images/ws_photo-11.jpg?v=4",
         "assets/images/ws_hero_bw_prewedding_tent.jpg?v=4",
         "assets/images/ws_hero_river_couple.jpg?v=4",
-        "assets/images/ws_hero_flying_gown_bridge.jpg?v=4",
+        "assets/images/ws_feat_campfire.jpg?v=4",
         "assets/images/ws_hero_haldi_kiss_sunglasses.jpg?v=4"
       ]
     },
@@ -755,7 +754,7 @@ function initProjectsGallery() {
     "lakme-fashion": {
       "title": "LAKMÉ SALON & BRIDAL COUTURE CAMPAIGNS",
       "images": [
-        "assets/images/ws_service_bridal_velvet_portrait.jpg?v=4",
+        "assets/images/ws_hero_bride_armchair_lamp.jpg?v=4",
         "assets/images/ws_hero_regal_bride_velvet.jpg?v=4",
         "assets/images/ws_hero_radiant_red_bride.jpg?v=4",
         "assets/images/ws_photo-14.jpg?v=4",
