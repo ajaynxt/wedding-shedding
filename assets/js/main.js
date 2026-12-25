@@ -642,7 +642,7 @@ function initProjectsGallery() {
     "royal-wedding": {
       "title": "ROYAL WEDDING CELEBRATION",
       "images": [
-        "assets/images/ws_photo-09.jpg?v=4",
+        "assets/images/ws_hero.jpg?v=4",
         "assets/images/ws_hero_poolside_couple.jpg?v=4",
         "assets/images/ws_hero_intimate_couple_embrace.jpg?v=4",
         "assets/images/ws_hero_tender_hand_kiss.jpg?v=4",
@@ -674,10 +674,10 @@ function initProjectsGallery() {
       "images": [
         "assets/images/ws_hero_vintage_car_couple.jpg?v=4",
         "assets/images/ws_photo-11.jpg?v=4",
-        "assets/images/ws_photo-10.jpg?v=4",
+        "assets/images/ws_hero_bw_prewedding_tent.jpg?v=4",
         "assets/images/ws_hero_river_couple.jpg?v=4",
         "assets/images/ws_hero_flying_gown_bridge.jpg?v=4",
-        "assets/images/ws_feat_sunset.jpg?v=4"
+        "assets/images/ws_hero_haldi_kiss_sunglasses.jpg?v=4"
       ]
     },
     // 4. Sacred Rituals & Traditions
@@ -744,7 +744,6 @@ function initProjectsGallery() {
       "videoUrl": "https://drive.google.com/file/d/1Q9NNlStf5vIOe0dfpRZUeGRCa7kcApfV/preview",
       "videoBadge": "4K HAUTE COUTURE RUNWAY &middot; BOUGIE CUT 2",
       "images": [
-        "assets/images/ws_video_bougie.jpg?v=4",
         "assets/images/ws_service_fashion_model.jpg?v=4",
         "assets/images/ws_photo-14.jpg?v=4",
         "assets/images/ws_photo-12.jpg?v=4",
@@ -883,7 +882,6 @@ function initProjectsGallery() {
     "swiss-village": {
       "title": "THE SWISS VILLAGE LUXURY RESORT CINEMATOGRAPHY",
       "images": [
-        "assets/images/films/film_sagar_manshi_rishikesh.jpg?v=3",
         "assets/images/ws_realestate_amore.jpg?v=3",
         "assets/images/ws_video_school.jpg?v=3",
         "assets/images/ws_video_ecommerce.jpg?v=3"

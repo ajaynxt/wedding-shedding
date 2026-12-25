@@ -8,19 +8,9 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://weddingshedding.in/assets/images/ws_photo-09.jpg</image:loc>
-      <image:title>Candid Wedding Couple Portrait - Wedding Shedding</image:title>
-      <image:caption>Joyful wedding couple portrait by Wedding Shedding Studio</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://weddingshedding.in/assets/images/ws_haldi_couple.jpg</image:loc>
       <image:title>Vibrant Haldi Ceremony Couple Photoshoot Delhi</image:title>
       <image:caption>Authentic Haldi couple photography by Wedding Shedding Studio</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://weddingshedding.in/assets/images/ws_photo-10.jpg</image:loc>
-      <image:title>Romantic Pre-Wedding Shoot Delhi NCR &amp; Destination</image:title>
-      <image:caption>Cinematic pre-wedding photography with licensed 4K aerial drone coverage</image:caption>
     </image:image>
   </url>
 
@@ -78,11 +68,6 @@
       <image:title>Vibrant Haldi Couple Photoshoot Delhi NCR</image:title>
       <image:caption>Authentic Haldi couple photography by Wedding Shedding</image:caption>
     </image:image>
-    <image:image>
-      <image:loc>https://weddingshedding.in/assets/images/ws_photo-10.jpg</image:loc>
-      <image:title>Pre-Wedding Destination Shoot Delhi NCR</image:title>
-      <image:caption>Romantic pre-wedding films with 4K aerial drone captures</image:caption>
-    </image:image>
   </url>
 
   <!-- Corporate & Commercial Productions -->
@@ -105,11 +90,6 @@
       <image:loc>https://weddingshedding.in/assets/images/ws_video_ecommerce.jpg</image:loc>
       <image:title>E-Commerce Store &amp; Brand Explainer Video Production</image:title>
       <image:caption>High-converting product explainer videos and commercial shoots</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://weddingshedding.in/assets/images/ws_video_bougie.jpg</image:loc>
-      <image:title>Bougie Cut 2 Fashion Editorial &amp; Commercial Shoot</image:title>
-      <image:caption>High-fashion editorial film, designer runway, and apparel lookbook</image:caption>
     </image:image>
   </url>
 
@@ -157,11 +137,6 @@
       <image:title>Mega Gala Live Event &amp; Awards Night Delhi</image:title>
       <image:caption>Red carpet gala, award ceremonies, and keynote multi-cam coverage</image:caption>
     </image:image>
-    <image:image>
-      <image:loc>https://weddingshedding.in/assets/images/ws_photo-09.jpg</image:loc>
-      <image:title>PUBG Esports Tournament Photography &amp; Stage Cinematography</image:title>
-      <image:caption>National gaming championship arena and live pro esports coverage</image:caption>
-    </image:image>
   </url>
 
   <!-- Healthcare & Education -->
@@ -205,11 +180,6 @@
       <image:title>Vibrant Haldi Ceremony Delhi NCR</image:title>
       <image:caption>Authentic emotional Haldi celebrations and couple portraits</image:caption>
     </image:image>
-    <image:image>
-      <image:loc>https://weddingshedding.in/assets/images/ws_photo-10.jpg</image:loc>
-      <image:title>Pre-Wedding Photography Shoot Delhi NCR</image:title>
-      <image:caption>Cinematic pre-wedding film and portrait sessions in Delhi NCR</image:caption>
-    </image:image>
   </url>
 
   <!-- Best Destination Wedding Photographer in Jaipur & Rajasthan -->
@@ -218,11 +188,6 @@
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://weddingshedding.in/assets/images/ws_photo-09.jpg</image:loc>
-      <image:title>Destination Wedding Cinematography Jaipur &amp; Udaipur</image:title>
-      <image:caption>4K aerial drone and cinematic wedding films for destination couples</image:caption>
-    </image:image>
   </url>
   <url>
     <loc>https://weddingshedding.in/pre-wedding.html</loc>
