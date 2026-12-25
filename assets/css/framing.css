@@ -20,3 +20,18 @@
 #nkh img.nkh__img{transition:transform .6s var(--ease),filter .35s ease}
 #nkh .nkh__item:nth-child(5) .nkh__kicker{transition-delay:.08s}#nkh .nkh__item:nth-child(5) .nkh__name{transition-delay:.12s}
 #nkh .nkh__item:nth-child(5) .nkh__desc{transition-delay:.16s}#nkh .nkh__item:nth-child(5) .nkh__go{transition-delay:.2s}
+/* Brighter photographs: colour side panels, lighter overlays, exposure lift for low-light frames. */
+#nkh .nkh__item{--lift:1}
+#nkh .nkh__item:has(img:is([src*="red_bride_kaliras"],[src*="palace_chandelier"])){--lift:1.36}
+#nkh .nkh__item:has(img:is([src*="armchair_lamp"],[src*="palace_corridor"],[src*="bw_prewedding"])){--lift:1.3}
+#nkh .nkh__item:has(img[src*="radiant_red_bride"]){--lift:1.08}
+#nkh img.nkh__img,#nkh .nkh__list.has-hot .nkh__item:nth-child(5):not(.is-hot) .nkh__img{filter:saturate(.88) brightness(var(--lift))}
+#nkh .nkh__item:nth-child(5) .nkh__img,#nkh .nkh__list.has-hot .nkh__item.is-hot .nkh__img{filter:brightness(var(--lift))}
+#nkh .nkh__tint{background:linear-gradient(180deg,rgba(11,10,9,.04) 30%,rgba(11,10,9,.4) 62%,rgba(11,10,9,.86) 100%)}
+#nkh .nkh__shade{background:linear-gradient(0deg,rgba(11,10,9,.9) 0,rgba(11,10,9,.58) 24%,rgba(11,10,9,.14) 46%,transparent 58%)}
+.film-slide .nk-film-thumbwrap::after{background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.38) 100%)!important}
+.film-slide .nk-film-thumb{opacity:1!important;filter:brightness(1.14)!important}
+:is(.camera-reel-imgwrap,.project-card-img,.sbi_item,main figure) img:is([src*="campfire"],[src*="photo-01"],[src*="photo-08"],[src*="ig_post_03"],[src*="video_event"]){filter:brightness(1.35)}
+:is(.camera-reel-imgwrap,.project-card-img) img:is([src*="vintage_car"],[src*="photo-06"],[src*="photo-12"],[src*="candid_smile"]){filter:brightness(1.12)}
+.about-portrait-frame img{filter:grayscale(1) contrast(1.02) brightness(1.14)!important}
+@media(max-width:767px){html body main #nkh .nkh__item:nth-child(5) img.nkh__img{filter:brightness(var(--lift))!important}}
