@@ -1,30 +1,30 @@
-/* Luxury palette: imperial emerald, pearl ivory, antique gold. The black mode keeps its own colours. */
-body:not(.theme-dark){--bg:#fbf7ee;--bg-alt:#f4ecdb;--bg-card:#fffcf5;--bg-card-hover:#f8f1e2;--iv:#12251d;--bd:#2b332e;--t3:#575a4e;--ln:#e0d2b4;--ln-dark:#cbb88f;--g:#79570f;--gh:#5f430a;background-color:#fbf7ee}
-body:not(.theme-dark) .nkh{--iv:#12251d;--bd:#2b332e;--ln:#e0d2b4;--bg:#fbf7ee}
-body:not(.theme-dark) .site-header{background-color:rgba(253,250,243,.96)}
-body:not(.theme-dark) .mobile-drawer{background:#fbf7ee}
-body:not(.theme-dark) .nkh__header{background:#fffcf5;border-color:#dcc897}
-body:not(.theme-dark) :is(.nk-ig-section,.nkx-feat,.nk-packages-section,.nk-films-section,.nk-locations-seo){background:#fbf7ee!important}
-body:not(.theme-dark) :is(.nk-services-section,.nk-appendix,.ws-seo-faq){background:#f4ecdb!important}
-body:not(.theme-dark) :is(.ws-price-card,.ws-price-panel,.package-booking-process article,.nk-review-card,.policy-card){background:#fffcf5!important;box-shadow:0 10px 30px -18px rgba(70,52,14,.35)}
-body:not(.theme-dark) .ws-price-area :is(.ws-price-panel,.ws-price-card){border-color:#e0d2b4}
+/* Luxury palette: black, white and gold, taken from the studio logo. The black mode keeps its own colours. */
+body:not(.theme-dark){--bg:#ffffff;--bg-alt:#f6f5f2;--bg-card:#ffffff;--bg-card-hover:#f7f5ef;--iv:#0d0d0d;--bd:#2a2a2a;--t3:#5a5a5a;--ln:#e4dcc8;--ln-dark:#cbb88f;--g:#79570f;--gh:#5f430a;background-color:#ffffff}
+body:not(.theme-dark) .nkh{--iv:#0d0d0d;--bd:#2a2a2a;--ln:#e4dcc8;--bg:#ffffff}
+body:not(.theme-dark) .site-header{background-color:rgba(255,255,255,.96)}
+body:not(.theme-dark) .mobile-drawer{background:#ffffff}
+body:not(.theme-dark) .nkh__header{background:#ffffff;border-color:#dcc897}
+body:not(.theme-dark) :is(.nk-ig-section,.nkx-feat,.nk-packages-section,.nk-films-section,.nk-locations-seo){background:#ffffff!important}
+body:not(.theme-dark) :is(.nk-services-section,.nk-appendix,.ws-seo-faq){background:#f6f5f2!important}
+body:not(.theme-dark) :is(.ws-price-card,.ws-price-panel,.package-booking-process article,.nk-review-card,.policy-card){background:#ffffff!important;box-shadow:0 10px 30px -18px rgba(70,52,14,.35)}
+body:not(.theme-dark) .ws-price-area :is(.ws-price-panel,.ws-price-card){border-color:#e4dcc8}
 body:not(.theme-dark) .ws-price-card:nth-child(2){border-color:#b08a3a}
 /* Deep sections */
-body:not(.theme-dark) :is(.nkx-stats,.nk-projects-section,.nk-about-section,.nk-cta-section){background:radial-gradient(90% 120% at 50% 0%,#1b4435 0%,#10291f 48%,#0a1c15 100%)!important}
+body:not(.theme-dark) :is(.nkx-stats,.nk-projects-section,.nk-about-section,.nk-cta-section){background:radial-gradient(90% 120% at 50% 0%,#2b2721 0%,#131211 48%,#060606 100%)!important}
 body:not(.theme-dark) :is(.nk-projects-section){--iv:#fbf3de;--bd:#ebe4d3;--t3:#cfc6af;--g:#e2c173;--gh:#f3dca3;--ln:rgba(226,193,115,.32);color:#ebe4d3}
 body:not(.theme-dark) .nk-projects-section>.nkx-rv:not(.section-header):not(.camera-reel-outer),
-body:not(.theme-dark) .nk-projects-section .portfolio-slider-ctrl{--iv:#12251d;--bd:#2b332e;--t3:#575a4e;--g:#79570f;--gh:#5f430a;--ln:#e0d2b4}
-body:not(.theme-dark) .camera-reel-outer{background:#0a1712!important;border-color:rgba(226,193,115,.35)!important}
-body:not(.theme-dark) :is(.camera-reel-card,.film-slide,.nk-film-body){background:#12231b!important}
-body:not(.theme-dark) .mobile-bottom-bar{background:rgba(10,28,21,.97)!important}
+body:not(.theme-dark) .nk-projects-section .portfolio-slider-ctrl{--iv:#0d0d0d;--bd:#2a2a2a;--t3:#5a5a5a;--g:#79570f;--gh:#5f430a;--ln:#e4dcc8}
+body:not(.theme-dark) .camera-reel-outer{background:#080808!important;border-color:rgba(226,193,115,.35)!important}
+body:not(.theme-dark) :is(.camera-reel-card,.film-slide,.nk-film-body){background:#161514!important}
+body:not(.theme-dark) .mobile-bottom-bar{background:rgba(10,10,10,.97)!important}
 /* Gold fills carry dark text; gold text sits on light grounds */
 body:not(.theme-dark) :is(.portfolio-filter-btn.is-active,.nk-ig-btn,.package-booking-process article>span:first-child[style*="absolute"],a[title^="WeddingWire"]>span:first-of-type){background:linear-gradient(135deg,#e6c878,#c39a42)!important;color:#14110a!important}
 body:not(.theme-dark) .films-filter-btn.is-active{color:#5f430a!important}
-body:not(.theme-dark) .project-card:not(.camera-reel-card){--iv:#12251d;--bd:#2b332e;--t3:#575a4e;--g:#79570f;--gh:#5f430a;--ln:#e0d2b4;background:#fffcf5!important}
+body:not(.theme-dark) .project-card:not(.camera-reel-card){--iv:#0d0d0d;--bd:#2a2a2a;--t3:#5a5a5a;--g:#79570f;--gh:#5f430a;--ln:#e4dcc8;background:#ffffff!important}
 body:not(.theme-dark) .nk-cta-section{--iv:#fbf3de;--bd:#ebe4d3;--t3:#cfc6af;--g:#e2c173}
 body:not(.theme-dark) .nk-cta-section p{color:#ebe4d3!important}
 body:not(.theme-dark) .nk-projects-section>.section-header p:first-child{color:#e2c173!important}
-body:not(.theme-dark) :is(.portfolio-slide-count,.portfolio-slide-count *){color:#12251d!important}
+body:not(.theme-dark) :is(.portfolio-slide-count,.portfolio-slide-count *){color:#0d0d0d!important}
 body:not(.theme-dark) .nk-about-section p{color:#d3cbb8!important}
 body:not(.theme-dark) .camera-reel-sub{color:#b9b19f!important}
 body:not(.theme-dark) .nk-btn-editorial{color:#5f430a!important}
@@ -33,9 +33,9 @@ body:not(.theme-dark) :is(.nk-services-section,.nk-packages-section)>.section-he
 body:not(.theme-dark) .nk-cta-section .nk-btn-editorial,body:not(.theme-dark) .nk-cta-section .nk-btn-editorial span{color:#f3dca3!important}
 body:not(.theme-dark) .nk-cta-section .btn-gold-solid{color:#14110a!important}
 /* Smaller guide pages have their own inline palette */
-body:not(.theme-dark)>header:not(.site-header){background:#fdfaf3}
-.ws-price-area .ws-price-btn{background:#17402f;border:1px solid #17402f}
-.ws-price-area .ws-price-btn:hover{background:#0e2b1f}
-.ws-price-days button[aria-pressed=true]{background:#17402f!important;border-color:#17402f!important}
-body:not(.theme-dark) main #nkh{background:radial-gradient(70% 70% at 50% 45%,#fffdf7,#f7efdf)!important}
-body:not(.theme-dark) main #nkh .nkh__header{background:#fffcf5!important;border-color:#dcc897!important}
+body:not(.theme-dark)>header:not(.site-header){background:#ffffff}
+.ws-price-area .ws-price-btn{background:#0d0d0d;border:1px solid #0d0d0d}
+.ws-price-area .ws-price-btn:hover{background:#2f2a20}
+.ws-price-days button[aria-pressed=true]{background:#0d0d0d!important;border-color:#0d0d0d!important}
+body:not(.theme-dark) main #nkh{background:radial-gradient(70% 70% at 50% 45%,#ffffff,#f4f2ec)!important}
+body:not(.theme-dark) main #nkh .nkh__header{background:#ffffff!important;border-color:#dcc897!important}
