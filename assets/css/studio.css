@@ -41,3 +41,4 @@ html:root body main .st-view .st-a{filter:saturate(.34) contrast(.5) brightness(
 .st-side{padding:6px 4px}.st-steps,.st-his{display:none}
 .st-time{padding:8px 10px 12px;border-radius:20px}.st-clip{height:54px;border-radius:9px}.st-clip span{background-size:54px 54px}.st-v{gap:3px}.st-wave{height:34px}.st-tag{bottom:12px;font-size:13px;padding:7px 12px}.st-tag--l{left:12px}.st-tag--r{right:12px}.st-cta{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){.st *{transition:none!important;animation:none!important}}
+html:root,html:root body{overflow-x:clip!important}
