@@ -2,12 +2,12 @@
   "royal-wedding": {
     "title": "ROYAL WEDDING CELEBRATION",
     "images": [
-      "assets/images/ws_photo-04.jpg",
+      "assets/images/ws_hero_poolside_couple.jpg",
       "assets/images/ws_hero.jpg",
       "assets/images/instagram/ig_post_03_editorial_bride.jpg",
-      "assets/images/ws_celebration_01.jpg",
+      "assets/images/ws_hero_intimate_couple_embrace.jpg",
       "assets/images/instagram/ig_post_01_bride_glow.jpg",
-      "assets/images/ws_family_01.jpg"
+      "assets/images/ws_hero_groom_wave.jpg"
     ]
   },
   "haldi-sangeet": {
@@ -17,7 +17,7 @@
       "assets/images/instagram/ig_post_08_haldi_anshu_sona.jpg",
       "assets/images/instagram/ig_post_05_candid_smile.jpg",
       "assets/images/films/film_haldi_ceremony_teaser.jpg",
-      "assets/images/ws_celebration_01.jpg",
+      "assets/images/ws_hero_haldi_groom_laugh.jpg",
       "assets/images/instagram/ig_post_pinned_anshu_sona.jpg"
     ]
   },
@@ -25,7 +25,7 @@
     "title": "ROMANTIC PRE-WEDDING STORIES",
     "images": [
       "assets/images/instagram/ig_post_pinned_cinematic_couple.jpg",
-      "assets/images/ws_couple_portrait.jpg",
+      "assets/images/ws_hero_vintage_car_couple.jpg",
       "assets/images/films/film_sagar_manshi_rishikesh.jpg",
       "assets/images/films/film_shobhit_prewedding.jpg",
       "assets/images/ws_hero_engagement_couple.jpg",
@@ -38,7 +38,7 @@
       "assets/images/instagram/ig_post_01_bride_glow.jpg",
       "assets/images/instagram/ig_post_09_bridal_queen.jpg",
       "assets/images/instagram/ig_post_03_editorial_bride.jpg",
-      "assets/images/ws_celebration_01.jpg",
+      "assets/images/ws_hero_red_bride_kaliras.jpg",
       "assets/images/instagram/ig_post_05_candid_smile.jpg",
       "assets/images/instagram/ig_post_07_fashion_bride.jpg"
     ]

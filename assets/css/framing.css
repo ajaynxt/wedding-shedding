@@ -4,9 +4,8 @@
 .project-card:not(.camera-reel-card) .project-card-img{aspect-ratio:5/4!important;max-height:none!important}
 #films .film-slide .nk-film-thumbwrap,.film-slide .nk-film-thumbwrap{max-height:none!important;aspect-ratio:16/9}
 .nk-film-thumbwrap img{object-position:50% 20%}
-:is(.camera-reel-imgwrap,.project-card-img) img:is([src*="haldi_groom_laugh"],[src*="haldi_ritual_bride"],[src*="mehendi_sunglasses"],[src*="purple_saree"],[src*="photo-04"]){object-position:50% 0!important}
+:is(.camera-reel-imgwrap,.project-card-img) img:is([src*="haldi_groom_laugh"],[src*="haldi_ritual_bride"],[src*="mehendi_sunglasses"],[src*="purple_saree"]){object-position:50% 0!important}
 :is(.camera-reel-imgwrap,.project-card-img) img[src*="engagement_couple"]{object-position:50% 34%!important}
-:is(.camera-reel-imgwrap,.project-card-img) img[src*="red_bride_emerald"]{object-position:50% 18%!important}
 :is(.camera-reel-imgwrap,.project-card-img) img[src*="vintage_car_couple"]{object-position:22% 50%!important}
 .about-portrait-frame img{object-position:60% 40%}
 @media(min-width:768px){

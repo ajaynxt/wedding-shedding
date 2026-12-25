@@ -334,3 +334,9 @@ html:root body main #nkh .lx-h1-seo{display:block;font:500 clamp(17px,1.45vw,21p
 html:root body main #nkh .lx-h1-line,html:root body main #nkh .lx-h1-line em{display:block}
 @media(min-width:1100px){html:root body main #nkh .lx-h1-line{white-space:nowrap}}
 html:root body main #nkh .lx-h1-line em{font-style:italic;color:#f3d68c}
+
+/* Service pages: whole photo, never stretched by its width/height attributes */
+html:root body .hero>img,html:root body .hero :is(figure,picture)>img{width:100%!important;height:auto!important;aspect-ratio:3/2!important;object-fit:cover;object-position:50% 40%;border-radius:32px!important;box-shadow:0 0 0 9px rgba(13,13,13,.05),0 0 0 10px rgba(13,13,13,.08),0 34px 60px -34px rgba(0,0,0,.5)}
+@media(min-width:900px){html:root body .hero:has(>img){grid-template-columns:1fr 1.1fr!important;gap:clamp(40px,5vw,72px)!important}}
+html:root body .cards>* h3{font:500 27px/1.12 var(--font-serif)!important;letter-spacing:-.01em!important}
+html:root body .cards>*{border-radius:26px!important}

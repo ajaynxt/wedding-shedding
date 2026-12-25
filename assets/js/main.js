@@ -642,17 +642,17 @@ function initProjectsGallery() {
     "royal-wedding": {
       "title": "ROYAL WEDDING CELEBRATION",
       "images": [
-        "assets/images/ws_haldi_couple.jpg?v=4",
-        "assets/images/ws_photo-01.jpg?v=3",
-        "assets/images/ws_celebration_01.jpg?v=3",
-        "assets/images/ws_photo-04.jpg?v=3",
-        "assets/images/ws_photo-02.jpg?v=3",
-        "assets/images/ws_photo-03.jpg?v=3",
-        "assets/images/ws_photo-05.jpg?v=3",
-        "assets/images/ws_photo-06.jpg?v=3",
-        "assets/images/ws_photo-07.jpg?v=3",
-        "assets/images/ws_photo-08.jpg?v=3",
-        "assets/images/ws_family_01.jpg?v=3"
+        "assets/images/ws_photo-09.jpg?v=4",
+        "assets/images/ws_hero_poolside_couple.jpg?v=4",
+        "assets/images/ws_hero_intimate_couple_embrace.jpg?v=4",
+        "assets/images/ws_hero_tender_hand_kiss.jpg?v=4",
+        "assets/images/ws_hero_regal_bride_velvet.jpg?v=4",
+        "assets/images/ws_hero_radiant_red_bride.jpg?v=4",
+        "assets/images/ws_photo-05.jpg?v=4",
+        "assets/images/ws_hero_palace_chandelier_couple.jpg?v=4",
+        "assets/images/ws_hero_bride_armchair_lamp.jpg?v=4",
+        "assets/images/ws_hero_bride_namaste_entry.jpg?v=4",
+        "assets/images/ws_hero_groom_wave.jpg?v=4"
       ]
     },
     // 2. Haldi & Sangeet
@@ -660,32 +660,36 @@ function initProjectsGallery() {
       "title": "VIBRANT HALDI & SANGEET CEREMONIES",
       "images": [
         "assets/images/ws_haldi_couple.jpg?v=4",
-        "assets/images/ws_celebration_01.jpg?v=3",
-        "assets/images/ws_photo-02.jpg?v=3",
-        "assets/images/ws_photo-07.jpg?v=3",
-        "assets/images/ws_family_01.jpg?v=3"
+        "assets/images/ws_hero_haldi_groom_laugh.jpg?v=4",
+        "assets/images/ws_hero_haldi_ritual_bride.jpg?v=4",
+        "assets/images/ws_hero_haldi_urli_bride.jpg?v=4",
+        "assets/images/ws_hero_friends_selfie.jpg?v=4",
+        "assets/images/ws_hero_atv_smoke_couple.jpg?v=4",
+        "assets/images/ws_photo-18.jpg?v=4"
       ]
     },
     // 3. Romantic Pre-Wedding
     "pre-wedding": {
       "title": "ROMANTIC PRE-WEDDING & DESTINATION STORIES",
       "images": [
-        "assets/images/ws_photo-05.jpg?v=3",
-        "assets/images/ws_photo-01.jpg?v=3",
-        "assets/images/ws_photo-02.jpg?v=3",
-        "assets/images/ws_photo-04.jpg?v=3"
+        "assets/images/ws_hero_vintage_car_couple.jpg?v=4",
+        "assets/images/ws_photo-11.jpg?v=4",
+        "assets/images/ws_photo-10.jpg?v=4",
+        "assets/images/ws_hero_river_couple.jpg?v=4",
+        "assets/images/ws_hero_flying_gown_bridge.jpg?v=4",
+        "assets/images/ws_feat_sunset.jpg?v=4"
       ]
     },
     // 4. Sacred Rituals & Traditions
     "rituals-traditions": {
       "title": "SACRED RITUALS, PHERAS & VIDAAI",
       "images": [
-        "assets/images/ws_photo-06.jpg?v=3",
-        "assets/images/ws_photo-03.jpg?v=3",
-        "assets/images/ws_photo-04.jpg?v=3",
-        "assets/images/ws_celebration_01.jpg?v=3",
-        "assets/images/ws_photo-08.jpg?v=3",
-        "assets/images/ws_photo-01.jpg?v=3"
+        "assets/images/ws_hero_red_bride_kaliras.jpg?v=4",
+        "assets/images/ws_hero_bride_palace_corridor.jpg?v=4",
+        "assets/images/ws_photo-05.jpg?v=4",
+        "assets/images/ws_hero_haldi_ritual_bride.jpg?v=4",
+        "assets/images/ws_hero_palace_chandelier_couple.jpg?v=4",
+        "assets/images/ws_hero_bride_namaste_entry.jpg?v=4"
       ]
     },
     // 5. Real Estate Amore (4K Drone Video)
@@ -740,24 +744,24 @@ function initProjectsGallery() {
       "videoUrl": "https://drive.google.com/file/d/1Q9NNlStf5vIOe0dfpRZUeGRCa7kcApfV/preview",
       "videoBadge": "4K HAUTE COUTURE RUNWAY &middot; BOUGIE CUT 2",
       "images": [
-        "assets/images/ws_video_bougie.jpg?v=3",
-        "assets/images/ws_photo-07.jpg?v=3",
-        "assets/images/ws_photo-14.jpg?v=3",
-        "assets/images/ws_photo-01.jpg?v=3",
-        "assets/images/ws_photo-08.jpg?v=3",
-        "assets/images/ws_photo-11.jpg?v=3"
+        "assets/images/ws_video_bougie.jpg?v=4",
+        "assets/images/ws_service_fashion_model.jpg?v=4",
+        "assets/images/ws_photo-14.jpg?v=4",
+        "assets/images/ws_photo-12.jpg?v=4",
+        "assets/images/ws_hero_regal_bride_velvet.jpg?v=4",
+        "assets/images/ws_photo-11.jpg?v=4"
       ]
     },
     // 9. Lakmé Fashion & Beauty
     "lakme-fashion": {
       "title": "LAKMÉ SALON & BRIDAL COUTURE CAMPAIGNS",
       "images": [
-        "assets/images/ws_photo-07.jpg?v=3",
-        "assets/images/ws_photo-01.jpg?v=3",
-        "assets/images/ws_photo-08.jpg?v=3",
-        "assets/images/ws_photo-14.jpg?v=3",
-        "assets/images/ws_photo-13.jpg?v=3",
-        "assets/images/ws_photo-11.jpg?v=3"
+        "assets/images/ws_service_bridal_velvet_portrait.jpg?v=4",
+        "assets/images/ws_hero_regal_bride_velvet.jpg?v=4",
+        "assets/images/ws_hero_radiant_red_bride.jpg?v=4",
+        "assets/images/ws_photo-14.jpg?v=4",
+        "assets/images/ws_photo-13.jpg?v=4",
+        "assets/images/ws_photo-11.jpg?v=4"
       ]
     },
     // 10. Healthcare & Medical Clinic (4K Video)
