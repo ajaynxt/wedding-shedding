@@ -1199,7 +1199,7 @@ function initPortfolioSlider() {
 
     const target = visible[activeIndex];
     if (target) {
-      const scrollPos = target.offsetLeft - track.offsetLeft;
+      const scrollPos = target.offsetLeft - track.offsetLeft - (parseFloat(getComputedStyle(track).paddingLeft) || 0);
       track.scrollTo({
         left: scrollPos,
         behavior: smooth ? 'smooth' : 'auto'
@@ -1323,7 +1323,7 @@ function initPortfolioSlider() {
       let closestIdx = 0;
       let minDiff = Infinity;
       visible.forEach((slide, idx) => {
-        const diff = Math.abs((slide.offsetLeft - track.offsetLeft) - currentScroll);
+        const diff = Math.abs((slide.offsetLeft - track.offsetLeft - (parseFloat(getComputedStyle(track).paddingLeft) || 0)) - currentScroll);
         if (diff < minDiff) {
           minDiff = diff;
           closestIdx = idx;
@@ -1775,7 +1775,7 @@ function initFilmsSlider() {
 
     const target = activeSlides[currentIndex];
     if (target) {
-      const targetLeft = target.offsetLeft - track.offsetLeft;
+      const targetLeft = target.offsetLeft - track.offsetLeft - (parseFloat(getComputedStyle(track).paddingLeft) || 0);
       track.scrollTo({ left: targetLeft, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }
     updateHUD();
@@ -1863,7 +1863,7 @@ function initFilmsSlider() {
       let closestIdx = 0;
       let minDiff = Infinity;
       activeSlides.forEach((slide, idx) => {
-        const diff = Math.abs(slide.offsetLeft - track.offsetLeft - scrollPos);
+        const diff = Math.abs(slide.offsetLeft - track.offsetLeft - (parseFloat(getComputedStyle(track).paddingLeft) || 0) - scrollPos);
         if (diff < minDiff) {
           minDiff = diff;
           closestIdx = idx;
@@ -1929,7 +1929,7 @@ function setupAutoSlider(config) {
 
     const target = slides[currentIndex];
     if (target) {
-      const targetLeft = target.offsetLeft - track.offsetLeft;
+      const targetLeft = target.offsetLeft - track.offsetLeft - (parseFloat(getComputedStyle(track).paddingLeft) || 0);
       track.scrollTo({ left: targetLeft, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }
     updateHUD();
@@ -1979,7 +1979,7 @@ function setupAutoSlider(config) {
       let closestIdx = 0;
       let minDiff = Infinity;
       slides.forEach((slide, idx) => {
-        const diff = Math.abs(slide.offsetLeft - track.offsetLeft - scrollPos);
+        const diff = Math.abs(slide.offsetLeft - track.offsetLeft - (parseFloat(getComputedStyle(track).paddingLeft) || 0) - scrollPos);
         if (diff < minDiff) {
           minDiff = diff;
           closestIdx = idx;

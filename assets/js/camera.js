@@ -9,9 +9,9 @@ function show(k){slides[i].classList.remove("is-on");i=(k+n)%n;const s=slides[i]
 function run(){clearInterval(timer);if(!paused&&seen&&!document.hidden)timer=setInterval(()=>show(i+1),3000)}
 function go(d){show(i+d);run()}
 function label(){f.classList.toggle("is-paused",paused);play.setAttribute("aria-label",paused?"Play slideshow":"Pause slideshow")}
-$(".wsc-prev").onclick=()=>go(-1);$(".wsc-next").onclick=()=>go(1);play.onclick=()=>{paused=!paused;label();run()};
+const all=(q,fn)=>f.querySelectorAll(q).forEach(b=>b.onclick=fn);all(".wsc-prev",()=>go(-1));all(".wsc-next",()=>go(1));play.onclick=()=>{paused=!paused;label();run()};
 info.onclick=()=>info.setAttribute("aria-pressed",String(!f.classList.toggle("no-info")));
-$(".wsc-shutter").onclick=()=>{f.classList.remove("is-shot");void f.offsetWidth;f.classList.add("is-shot");setTimeout(()=>go(1),still?0:80);setTimeout(()=>f.classList.remove("is-shot"),240)};
+all(".wsc-shutter",()=>{f.classList.remove("is-shot");void f.offsetWidth;f.classList.add("is-shot");setTimeout(()=>go(1),still?0:80);setTimeout(()=>f.classList.remove("is-shot"),240)});
 screen.addEventListener("keydown",e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();go(d)}});
 let sx=null;screen.addEventListener("touchstart",e=>{sx=e.touches[0].clientX},{passive:true});screen.addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>36)go(d<0?1:-1)},{passive:true});
 new IntersectionObserver(([e])=>{const was=seen;seen=e.isIntersecting;if(seen&&!was)light();run()},{threshold:.15}).observe(cam);document.addEventListener("visibilitychange",run);
