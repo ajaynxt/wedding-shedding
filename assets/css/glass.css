@@ -340,4 +340,4 @@ html:root body .hero>img,html:root body .hero :is(figure,picture)>img{width:100%
 @media(min-width:900px){html:root body .hero:has(>img){grid-template-columns:1fr 1.1fr!important;gap:clamp(40px,5vw,72px)!important}}
 html:root body .cards>* h3{font:500 27px/1.12 var(--font-serif)!important;letter-spacing:-.01em!important}
 html:root body .cards>*{border-radius:26px!important}
-html:root body>header :is(.brand,.logo,a[href="/"]:first-child:not(:has(svg)):not(:has(img))){font:600 25px/1 var(--font-serif)!important;color:#0d0d0d!important;letter-spacing:-.01em!important;text-decoration:none}
+html:root body>header:not(.site-header) :is(a.brand,a:first-child:not([class]):not(li a)){font:600 25px/1 var(--font-serif)!important;color:#0d0d0d!important;letter-spacing:-.01em!important;text-decoration:none}
