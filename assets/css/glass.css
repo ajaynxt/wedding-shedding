@@ -344,3 +344,10 @@ html:root body>header:not(.site-header) :is(a.brand,a:first-child:not([class]):n
 
 /* Festive calendar themes */
 #xmas[data-fest^=newyear] .xmas__glass{fill:#ffd98a}#xmas[data-fest^=newyear] .xmas__glass.c2{fill:#fff3d6}#xmas[data-fest^=sankranti] .xmas__wire{display:none}
+
+/* Hero colour: black satin with a gold edge on each fold, the same behind every photo */
+#nkh .lx-amb{display:none}
+html:root body main #nkh::before{content:""!important;display:block!important;position:absolute;inset:0;z-index:-2;pointer-events:none;opacity:1!important;filter:none!important;background:url(/assets/images/satin-black-gold.webp) 50% 50%/cover!important}
+html:root body main #nkh::after{background:linear-gradient(90deg,rgba(5,5,5,.8),rgba(5,5,5,.6) 42%,rgba(5,5,5,0) 76%),linear-gradient(180deg,rgba(5,5,5,.45),transparent 24%)}
+@media(max-width:820px){html:root body main #nkh::before{background-image:url(/assets/images/satin-black-gold-m.webp)!important}html:root body main #nkh::after{background:linear-gradient(180deg,rgba(5,5,5,.4),rgba(5,5,5,.12) 30%,rgba(5,5,5,.66) 64%,rgba(5,5,5,.72))}}
+@media(min-width:560px) and (max-width:820px){html:root body main #nkh::after{background:rgba(5,5,5,.66)}}
